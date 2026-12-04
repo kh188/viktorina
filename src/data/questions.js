@@ -1,0 +1,161 @@
+export const QUESTION_TIME = 15
+export const ROUND_SIZE = 6
+
+export const CATEGORIES = [
+  { id: 'all', label: 'Barchasi', emoji: '🎲' },
+  { id: 'it', label: 'IT', emoji: '💻' },
+  { id: 'science', label: 'Fan', emoji: '🔬' },
+  { id: 'general', label: 'Umumiy', emoji: '🌍' },
+]
+
+export const QUESTIONS = [
+  {
+    id: 'it-1',
+    category: 'it',
+    question: 'HTML veb-sahifada nima uchun javob beradi?',
+    options: ['Sahifa tuzilmasi uchun', 'Dizayn uchun', "Ma'lumotlar bazasi uchun", 'Server logikasi uchun'],
+    correctIndex: 0,
+    explanation: "HTML sahifaning tuzilmasini (sarlavha, matn, tugma va boshqalar) belgilaydi. Dizayn uchun CSS, logika uchun JavaScript ishlatiladi.",
+  },
+  {
+    id: 'it-2',
+    category: 'it',
+    question: "React'da komponent holatini (state) qaysi hook boshqaradi?",
+    options: ['useState', 'useEffect', 'useContext', 'useRef'],
+    correctIndex: 0,
+    explanation: "useState state yaratadi va uni yangilash funksiyasini qaytaradi. State o'zgarsa, komponent qayta render bo'ladi.",
+  },
+  {
+    id: 'it-3',
+    category: 'it',
+    question: 'localStorage qanday turdagi ma\u2019lumot saqlaydi?',
+    options: ['Faqat matn (string)', 'Faqat raqam', 'Faqat obyekt', 'Faqat massiv'],
+    correctIndex: 0,
+    explanation: "localStorage faqat matn saqlaydi. Obyekt yoki massivni saqlash uchun avval JSON.stringify, o'qishda esa JSON.parse ishlatiladi.",
+  },
+  {
+    id: 'it-4',
+    category: 'it',
+    question: "CSS Flexbox'da elementlarni asosiy o'q bo'ylab markazlash uchun qaysi xususiyat ishlatiladi?",
+    options: ['justify-content: center', 'align-items: center', 'text-align: center', 'margin: auto'],
+    correctIndex: 0,
+    explanation: "justify-content asosiy o'q bo'ylab (odatda gorizontal) tekislaydi. align-items ko'ndalang o'q bo'ylab tekislaydi.",
+  },
+  {
+    id: 'it-5',
+    category: 'it',
+    question: "JavaScript'da massiv oxiriga element qo'shadigan metod qaysi?",
+    options: ['push()', 'pop()', 'shift()', 'slice()'],
+    correctIndex: 0,
+    explanation: "push() massiv oxiriga element qo'shadi. pop() oxiridan olib tashlaydi, shift() boshidan olib tashlaydi.",
+  },
+  {
+    id: 'it-6',
+    category: 'it',
+    question: 'useEffect hook qachon ishlaydi?',
+    options: ['Komponent render bo\u2019lgandan keyin', 'Renderdan oldin', 'Faqat tugma bosilganda', 'Faqat state o\u2019zgarganda'],
+    correctIndex: 0,
+    explanation: "useEffect renderdan keyin yon effektlar (timer, fetch, localStorage) uchun ishlaydi. U bog'liqliklar massivi bilan boshqariladi.",
+  },
+  {
+    id: 'science-1',
+    category: 'science',
+    question: 'Quyosh sistemasidagi eng katta sayyora qaysi?',
+    options: ['Yupiter', 'Saturn', 'Yer', 'Mars'],
+    correctIndex: 0,
+    explanation: "Yupiter massasi va hajmi bo'yicha eng katta sayyoradir. Uning ichiga 1300 dan ortiq Yer sig'adi.",
+  },
+  {
+    id: 'science-2',
+    category: 'science',
+    question: 'Suvning kimyoviy formulasi qanday?',
+    options: ['H\u2082O', 'CO\u2082', 'O\u2082', 'H\u2082SO\u2084'],
+    correctIndex: 0,
+    explanation: "Suv molekulasi ikkita vodorod (H) va bitta kislorod (O) atomidan iborat: H\u2082O.",
+  },
+  {
+    id: 'science-3',
+    category: 'science',
+    question: 'Yorug\u2019lik tezligi taxminan qancha?',
+    options: ['300 000 km/s', '30 000 km/s', '3 000 km/s', '300 km/s'],
+    correctIndex: 0,
+    explanation: "Vakuumda yorug'lik tezligi taxminan 299 792 km/s, ya'ni 300 000 km/s ga yaqin.",
+  },
+  {
+    id: 'science-4',
+    category: 'science',
+    question: 'Inson tanasidagi eng katta organ qaysi?',
+    options: ['Teri', 'Jigar', 'O\u2019pka', 'Yurak'],
+    correctIndex: 0,
+    explanation: "Teri tananing eng katta organi hisoblanadi. U organizmni tashqi muhitdan himoya qiladi.",
+  },
+  {
+    id: 'science-5',
+    category: 'science',
+    question: "O'simliklar fotosintez jarayonida qaysi gazni yutadi?",
+    options: ['Karbonat angidrid (CO\u2082)', 'Kislorod (O\u2082)', 'Azot (N\u2082)', 'Vodorod (H\u2082)'],
+    correctIndex: 0,
+    explanation: "Fotosintezda o'simliklar karbonat angidridni yutib, kislorod chiqaradi va quyosh energiyasini saqlaydi.",
+  },
+  {
+    id: 'science-6',
+    category: 'science',
+    question: 'Yerdagi eng katta okean qaysi?',
+    options: ['Tinch okeani', 'Atlantika okeani', 'Hind okeani', 'Shimoliy Muz okeani'],
+    correctIndex: 0,
+    explanation: "Tinch okeani eng katta va eng chuqur okean bo'lib, Yer yuzasining taxminan uchdan bir qismini egallaydi.",
+  },
+  {
+    id: 'general-1',
+    category: 'general',
+    question: "O'zbekiston poytaxti qaysi shahar?",
+    options: ['Toshkent', 'Samarqand', 'Buxoro', 'Namangan'],
+    correctIndex: 0,
+    explanation: "Toshkent O'zbekistonning poytaxti va eng yirik shahri hisoblanadi.",
+  },
+  {
+    id: 'general-2',
+    category: 'general',
+    question: "O'zbekiston mustaqillik kuni qachon nishonlanadi?",
+    options: ['1-sentyabr', '8-dekabr', '9-may', '21-mart'],
+    correctIndex: 0,
+    explanation: "O'zbekiston 1991-yil 1-sentyabrda mustaqillikka erishgan va bu kun har yili nishonlanadi.",
+  },
+  {
+    id: 'general-3',
+    category: 'general',
+    question: 'Registon majmuasi qaysi shaharda joylashgan?',
+    options: ['Samarqand', 'Buxoro', 'Xiva', 'Toshkent'],
+    correctIndex: 0,
+    explanation: "Registon Samarqandning markazida joylashgan va uchta madrasadan iborat mashhur me'moriy majmuadir.",
+  },
+  {
+    id: 'general-4',
+    category: 'general',
+    question: "O'zbekiston bayrog'ida nechta yulduz bor?",
+    options: ['12', '8', '10', '16'],
+    correctIndex: 0,
+    explanation: "O'zbekiston bayrog'ida 12 ta oq yulduz bor. Ular 12 oyni va yilning mukammalligini ramziy ifodalaydi.",
+  },
+  {
+    id: 'general-5',
+    category: 'general',
+    question: "Dunyodagi eng baland tog' cho'qqisi qaysi?",
+    options: ['Everest', 'K2', 'Kilimanjaro', 'Elbrus'],
+    correctIndex: 0,
+    explanation: "Everest (Jomolungma) dengiz sathidan 8849 metr balandlikda joylashgan eng baland cho'qqidir.",
+  },
+  {
+    id: 'general-6',
+    category: 'general',
+    question: 'Afrikadagi eng uzun daryo qaysi?',
+    options: ['Nil', 'Kongo', 'Niger', 'Zambezi'],
+    correctIndex: 0,
+    explanation: "Nil daryosi Afrikadagi eng uzun daryo bo'lib, taxminan 6650 km uzunlikka ega.",
+  },
+]
+
+export function getCategoryLabel(id) {
+  const category = CATEGORIES.find((item) => item.id === id)
+  return category ? category.label : id
+}
